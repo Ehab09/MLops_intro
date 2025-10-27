@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/mlruns/884692308900418280/7b03b4d47966422999d4db763dcd954c/artifacts
+end_time: 1761577918289
+entry_point_name: ''
+experiment_id: '884692308900418280'
+lifecycle_stage: active
+run_id: 7b03b4d47966422999d4db763dcd954c
+run_name: bouncy-chimp-555
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761577917196
+status: 3
+tags: []
+user_id: root

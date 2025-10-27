@@ -1,0 +1,6 @@
+artifact_location: file:///app/mlruns/mlruns/884692308900418280
+creation_time: 1761571507595
+experiment_id: '884692308900418280'
+last_update_time: 1761571507595
+lifecycle_stage: active
+name: prediction_logs
