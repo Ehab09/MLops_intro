@@ -90,7 +90,7 @@ docker ps                     # List running containers
 
 ## 👨‍💻 Author
 **Ehab Shakooka** — MLOps Engineer  
-📧 Email: ehab.nour@gmail.com  
+📧 Email: ehabo.nour@gmail.com  
 🌐 GitHub: [Ehab09](https://github.com/Ehab09)
 
 ---
@@ -106,4 +106,5 @@ docker ps                     # List running containers
 ## 🧩 License
 MIT License © 2025 Ehab Shakooka
 Update README formatting
+
 
